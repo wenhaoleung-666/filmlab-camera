@@ -1,0 +1,7 @@
+APK 构建步骤：
+1. 在电脑安装 Android Studio（包含 Android SDK Platform 36）和 JDK 17。
+2. Android Studio > Open > 选择 FILM_LAB_Android 文件夹。
+3. 等待 Gradle Sync 下载依赖。
+4. Build > Build Bundle(s) / APK(s) > Build APK(s)。
+5. 输出通常在 app/build/outputs/apk/debug/app-debug.apk。
+6. 将 APK 传到 vivo X200 Ultra，允许该来源安装应用后安装。
